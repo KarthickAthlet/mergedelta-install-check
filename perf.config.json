@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "path": "/",
+      "pageGroup": "home"
+    }
+  ],
+  "runs": 3,
+  "formFactor": "mobile",
+  "budgetFile": null,
+  "failOn": "budget",
+  "comment": "always",
+  "localBuild": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "serve": {
+      "staticDir": "dist"
+    }
+  }
+}
