@@ -1,0 +1,13 @@
+:root { font-family: system-ui, sans-serif; color: #1f2933; background: #f7f8fa; }
+body { margin: 0; }
+.top { display: flex; gap: 1rem; align-items: baseline; padding: 1rem 1.5rem; background: #0f3d56; color: #fff; }
+main { max-width: 56rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.75rem; }
+.totals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.totals div { background: #fff; border: 1px solid #dde3ea; border-radius: 8px; padding: 1rem; }
+.totals span { display: block; color: #52606d; font-size: 0.85rem; }
+.totals b { font-size: 1.4rem; }
+table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #dde3ea; }
+th, td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid #eef1f4; }
+th { color: #52606d; font-weight: 600; font-size: 0.85rem; }

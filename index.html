@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Recent orders for Harbor Supply, a demo store." />
+    <title>Orders · Harbor Supply</title>
+  </head>
+  <body>
+    <header class="top">
+      <strong>Harbor Supply</strong>
+      <span>Orders</span>
+    </header>
+    <main>
+      <h1>This week's orders</h1>
+      <section class="totals" id="totals" aria-label="Weekly totals"></section>
+      <section aria-labelledby="recent-heading">
+        <h2 id="recent-heading">Recent orders</h2>
+        <table id="orders">
+          <thead>
+            <tr><th scope="col">Order</th><th scope="col">Customer</th><th scope="col">Day</th><th scope="col">Total</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
