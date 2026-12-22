@@ -7,4 +7,4 @@ npm ci
 npm run build
 ```
 
-`mergedelta.budgets.json` allows each pull request to add at most 20 KiB (gzip) of JavaScript and CSS.
+With `mergedelta.budgets.json`, MergeDelta flags pull requests that increase the compressed JavaScript and CSS bundle by more than 20 KiB. The budget is advisory: it doesn't block a merge.
