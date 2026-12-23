@@ -34,7 +34,7 @@ jobs:
       # The MergeDelta scan action, pinned by full commit SHA (1b-1 D4). No api-key, no
       # api-url, no tokens, no URLs: it builds and serves both commits on localhost.
       - name: MergeDelta scan
-        uses: mergedelta/action/scan@c957b2452535d580bc1e749dd645fb54591362fb # v1.9.2
+        uses: mergedelta/action/scan@08296deddc14941ce43fd4490c205f28863060f6 # v1.9.3
         with:
           config: perf.config.json
           mode: scan
